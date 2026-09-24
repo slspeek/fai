@@ -1,2 +1,2 @@
 [org/gnome/shell]
-favorite-apps = ['{%browser%}', 'code.desktop', 'Alacritty.desktop']
+favorite-apps = ['{%browser%}', 'com.microsoft.VSCode.desktop', 'Alacritty.desktop']
