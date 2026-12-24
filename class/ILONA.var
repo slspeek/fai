@@ -1,5 +1,5 @@
 HOSTNAME=ilonix
 username=ilona
-USERPW=$(echo $username | mkpasswd -m yescrypt -s)
+USERPW=$(echo ${username:0:1} | mkpasswd -m yescrypt -s)
 
 ROOTPW=
