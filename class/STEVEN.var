@@ -1,5 +1,4 @@
 username=steven
 HOSTNAME=steven
-USERPW=$(echo ${username:0:1} | mkpasswd -m yescrypt -s)
 ROOTPW=
 ITSME=1

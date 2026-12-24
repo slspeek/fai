@@ -1,0 +1,3 @@
+if [[ -v USERPW ]]; then
+  USERPW=$(echo ${username:0:1} | mkpasswd -m yescrypt -s)
+fi

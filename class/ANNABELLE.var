@@ -1,4 +1,2 @@
 username=annabelle
-USERPW=$(echo ${username:0:1} | mkpasswd -m yescrypt -s)
-
 ROOTPW=
